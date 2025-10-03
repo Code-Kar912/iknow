@@ -1,0 +1,36 @@
+h1{
+    font-family: arial;
+    color: blue;
+    text-align: center;
+}
+body{
+    background-attachment: fixed;
+    background-color: beige;
+    margin-left:34%;
+    width:50%;
+    height:fit-content;
+    align-content: center;
+    vertical-align: middle;
+}
+button{
+    background-color: aqua;
+    border-radius: 0.5cap;
+    font-size: 3cap;
+    align-content: center;
+    width: 200px;
+    height: 200px;
+    padding: 0.5cap;
+    margin:  0.5cap;
+    vertical-align: middle;
+    box-shadow: (0,0,70,110);
+
+}
+
+img{
+    
+box-shadow: 1cap;
+border-style: dotted;
+transition-delay: 5s;
+    max-width: 250px;
+    max-height: 350px;
+}
